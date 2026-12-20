@@ -1,0 +1,13 @@
+{
+  "name": "Health notes",
+  "short_name": "Health notes",
+  "description": "Plan your training week, tick off sets and track progress.",
+  "start_url": "./#/week",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#131518",
+  "theme_color": "#131518",
+  "icons": [
+    { "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}
