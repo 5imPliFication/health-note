@@ -102,6 +102,8 @@ const STRINGS = {
     'sync.title': 'Sync', 'sync.offHelp': 'Sync is off. Your data is saved in this browser only. To sync between devices, add your Supabase details to config.js (see README.md).',
     'sync.pitch': 'Sign in to keep your phone and laptop in sync. Your data is still saved on this device first, so it works offline.',
     'sync.signin': 'Sign in to sync', 'sync.signinTitle': 'Sign in', 'sync.signinBody': 'We’ll email you a sign-in link and a code. No password needed.',
+    'sync.signinBodyGoogle': 'Use your Google account, or get a sign-in link by email. No password needed.',
+    'sync.google': 'Continue with Google', 'sync.orEmail': 'or use email',
     'sync.email': 'Email', 'sync.send': 'Send link', 'sync.sending': 'Sending…', 'sync.sent': 'Check {email}. Open the link, or type the code here.',
     'sync.code': 'Code from the email', 'sync.verify': 'Sign in', 'sync.captcha': 'Please finish the check above first.',
     'sync.notReady': 'Sync is still connecting. Try again in a moment.',

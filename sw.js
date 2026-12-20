@@ -1,5 +1,5 @@
 /* Offline support: always try the network first (so updates show at once), fall back to the cache offline. */
-const CACHE = 'hn-v1';
+const CACHE = 'hn-v3';
 const SHELL = ['./', 'index.html', 'styles.css', 'config.js', 'icon.svg', 'manifest.webmanifest',
   'js/strings.js', 'js/util.js', 'js/data.js', 'js/store.js', 'js/sync.js', 'js/app.js'];
 
